@@ -1,0 +1,39 @@
+# ---- secrets / local config -------------------------------------------------
+.env
+.env.local
+*.pem
+*.key
+
+# ---- python -----------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# ---- generated data / artefacts ---------------------------------------------
+data/*.db
+data/*.db-journal
+data/*.sqlite
+data/traces.jsonl
+data/exports/
+data/eval_runs/
+data/rag_index/
+
+# ---- node / frontend --------------------------------------------------------
+node_modules/
+frontend/node_modules/
+frontend/dist/
+.vite/
+npm-debug.log*
+
+# ---- editors / os -----------------------------------------------------------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+data/*.db-shm
+data/*.db-wal
