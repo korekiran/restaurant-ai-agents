@@ -166,6 +166,25 @@ http://localhost:8000 by itself — one process, no Node needed at run time.
 
 ---
 
+## Deploy it (free, on Render)
+
+The repo includes a `Dockerfile` and a `render.yaml` Blueprint. The container
+builds the React UI, rebuilds the warehouse from the CSV extracts at startup
+(under a second) and serves the UI and the API from one FastAPI process, in
+deterministic demo mode: no API key and no model calls.
+
+1. Sign in to [Render](https://render.com) with GitHub.
+2. **New → Blueprint**, pick this repository, and apply.
+3. Open the service URL once the first deploy finishes.
+
+On Render's free plan the service sleeps after 15 minutes without traffic and
+takes about a minute to wake on the next visit.
+
+Locally with Docker: `docker build -t restaurant-ai-agents . && docker run -p 8000:8000 restaurant-ai-agents`,
+then open http://localhost:8000.
+
+---
+
 ## Architecture
 
 ```text
